@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12285a">
+<script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<title>Eu já doei, agora é sua vez! 💙 Dia de Doar · Equoterapia Bauru</title>
+<style>
+:root{--navy:#12285a;--blue:#2f6fd6;--sky:#e6f1ff;--sky2:#cfe3ff;--bg:#fff;--card:#fff;--tx:#1b2a4a;--mut:#5a6b8c;--ln:#dbe6f7;--h:#12285a;--inp:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a38;--card:#142450;--tx:#eaf1ff;--mut:#a9bbdc;--ln:#27407a;--sky:#17295a;--sky2:#1f3670;--h:#fff;--inp:#0f1d42}}
+:root[data-theme="dark"]{--bg:#0d1a38;--card:#142450;--tx:#eaf1ff;--mut:#a9bbdc;--ln:#27407a;--sky:#17295a;--sky2:#1f3670;--h:#fff;--inp:#0f1d42}
+:root[data-theme="light"]{--bg:#fff;--card:#fff;--tx:#1b2a4a;--mut:#5a6b8c;--ln:#dbe6f7;--sky:#e6f1ff;--sky2:#cfe3ff;--h:#12285a;--inp:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;height:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Nunito","Segoe UI",system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:"Baloo 2","Trebuchet MS",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+img{max-width:100%;display:block}
+section{padding:64px 20px}.wrap{max-width:1020px;margin:auto}
+.btn{display:inline-block;border:0;cursor:pointer;font:800 1rem inherit;font-family:inherit;padding:14px 26px;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;transition:transform .15s,box-shadow .15s;box-shadow:0 6px 18px rgba(18,40,90,.25)}
+.btn:hover{transform:translateY(-2px) scale(1.02)}.btn.light{background:#fff;color:var(--navy)}[data-theme="dark"] .btn:not(.light):not(.ghost):not(.wa){background:#2f6fd6}.btn.ghost{background:var(--sky);color:var(--h);box-shadow:none}.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none!important}
+.hero{background:linear-gradient(160deg,#0f2250,#1d4ba3 70%,#4b8cf0);color:#fff;text-align:center;position:relative;overflow:hidden;padding-top:36px;padding-bottom:90px}
+.hero img.logo{max-width:340px;margin:0 auto 26px;background:#fff;border-radius:16px;padding:8px}
+.hero h1{font-size:clamp(2.3rem,8vw,4.6rem);animation:pop .8s both}.hero p{max-width:640px;margin:0 auto 14px;font-size:1.1rem}
+.badge{display:flex;gap:14px;align-items:center;justify-content:center;background:rgba(255,255,255,.12);border-radius:20px;padding:14px;max-width:640px;margin:22px auto 28px;text-align:left;font-size:.95rem}
+.badge img{width:72px;border-radius:14px;flex:none}
+.heart{position:absolute;bottom:-30px;opacity:.5;animation:rise linear infinite;pointer-events:none}
+.runner{position:absolute;left:-340px;display:flex;align-items:center;gap:12px;pointer-events:none;animation:gal linear infinite}.runner .m{display:inline-flex}.hf{display:inline-block;transform:scaleX(-1);filter:brightness(0) invert(1);opacity:.85}.hb{display:inline-block;animation:bob .45s ease-in-out infinite alternate}@keyframes bob{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-7px) rotate(3deg)}}@keyframes gal{to{transform:translateX(calc(100vw + 380px))}}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@keyframes run{from{left:-60px}to{left:105%}}@keyframes pop{from{transform:scale(.8);opacity:0}}
+.wave{display:block;width:100%;height:50px;position:absolute;bottom:-1px;left:0}
+.two{display:grid;gap:34px;grid-template-columns:1fr 1fr;align-items:center}
+.photo{border-radius:28px;overflow:hidden;box-shadow:0 14px 36px rgba(18,40,90,.25);transform:rotate(-2deg)}
+.stat{display:inline-block;background:var(--sky);border-radius:18px;padding:12px 20px;margin:6px 6px 0 0}.stat b{font:800 2rem "Baloo 2",system-ui,sans-serif;color:var(--blue);display:block}
+.sky{background:var(--sky)}.sky h2{color:var(--h)}h2{font-size:clamp(1.7rem,5vw,2.6rem);color:var(--h)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));margin-top:26px}
+.card{background:var(--card);border:2px solid var(--ln);border-radius:26px;padding:26px;position:relative;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--blue)}.card .ic{font-size:2.4rem}.card.wide{grid-column:1/-1}
+.tag{position:absolute;top:-12px;right:18px;background:var(--navy);color:#fff;border-radius:99px;padding:3px 14px;font-size:.8rem;font-weight:800}
+.amts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.amts button{border:2px solid var(--ln);background:var(--card);color:var(--tx);border-radius:99px;padding:9px 16px;font:800 1rem inherit;font-family:inherit;cursor:pointer}
+.amts button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pix{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+#qr{background:#fff;padding:12px;border-radius:18px;border:2px solid var(--ln);width:max-content;min-width:200px;min-height:200px}
+#qr img{margin:auto}input.o{display:none;width:130px;background:var(--inp);color:var(--tx);padding:9px 12px;border-radius:99px;border:2px solid var(--blue);font:700 1rem inherit;font-family:inherit}
+.key{font:800 1.15rem monospace;background:var(--sky);padding:8px 12px;border-radius:12px;display:inline-block}
+.tiers{display:grid;gap:12px;margin:14px 0}.tier{border-radius:18px;padding:14px 16px;background:var(--sky)}.tier b{color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.chips span{background:var(--sky);border-radius:99px;padding:6px 13px;font-size:.92rem;font-weight:700}
+.heartsec{background:linear-gradient(160deg,#0f2250,#1d4ba3);color:#fff;text-align:center}.heartsec h2{color:#fff}
+.heartsec blockquote{font:700 clamp(1.4rem,4.5vw,2.2rem) "Baloo 2",system-ui,sans-serif;margin:0 auto 18px;max-width:760px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.gal img{border-radius:18px;aspect-ratio:1;object-fit:cover;width:100%}
+.share{text-align:center}.share .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+.counter{font-size:1.1rem;color:var(--mut)}
+footer{background:#0b1a3d;color:#cfe0ff;padding:40px 20px 110px;text-align:center;font-size:.95rem}footer a{color:#fff}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;background:#25d366;color:#fff;text-decoration:none;font-weight:800;padding:14px 20px;border-radius:99px;box-shadow:0 8px 22px rgba(0,0,0,.3);animation:beat 2.4s infinite}
+@keyframes beat{50%{transform:scale(1.06)}}
+.rv{opacity:0;transform:translateY(24px);transition:all .7s}.rv.in{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 20px;border-radius:99px;z-index:30;opacity:0;transition:opacity .3s;pointer-events:none;text-align:center}.toast.show{opacity:1}
+@media(max-width:760px){.two,.pix{grid-template-columns:1fr}.photo{transform:none}section{padding:48px 16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* ===== TEMA CLARO/ESCURO COM TRANSIÇÃO ===== */
+html.theming,html.theming *,html.theming *::before,html.theming *::after{transition:background-color .55s ease,color .55s ease,border-color .55s ease,fill .55s ease,box-shadow .55s ease!important}
+.theme{position:fixed;left:14px;top:calc(14px + env(safe-area-inset-top,0px));z-index:25;width:46px;height:46px;border-radius:50%;border:2px solid rgba(255,255,255,.55);background:rgba(18,40,90,.75);backdrop-filter:blur(6px);color:#fff;font-size:1.3rem;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.theme span{display:block;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}.theme:active span{transform:rotate(180deg) scale(.8)}
+/* ===== CONTADOR DE DOAÇÕES ===== */
+.reg{margin-top:26px;padding-top:22px;border-top:2px dashed var(--ln)}
+.reg h3{margin-bottom:.3em}
+.fld{display:block;margin:10px 0;font-weight:800;font-size:.95rem}
+.fld input[type=text],.fld textarea{display:block;width:100%;margin-top:5px;padding:11px 14px;border-radius:14px;border:2px solid var(--ln);background:var(--inp);color:var(--tx);font:600 1rem inherit;font-family:inherit}
+.fld textarea{resize:vertical;min-height:70px}.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--blue)}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-weight:700;font-size:.95rem;cursor:pointer}.chk input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--blue)}
+.sel{display:inline-block;background:var(--sky);border-radius:14px;padding:8px 14px;font-weight:800}.sel b{color:var(--blue)}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.totals{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px}.totals .stat{margin:0}
+.podium{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:14px 0 22px}
+.pod{border-radius:20px;padding:16px;text-align:center;border:2px solid var(--ln);background:var(--sky);transition:transform .2s}.pod:hover{transform:translateY(-3px)}
+.pod .m{font-size:2.4rem;line-height:1}.pod b{display:block;font-size:1.1rem;margin-top:4px;word-break:break-word}.pod .v{font:800 1.5rem "Baloo 2",system-ui,sans-serif;color:var(--blue)}
+.pod.g{border-color:#e6b422;background:linear-gradient(160deg,rgba(255,215,0,.25),var(--sky))}.pod.s{border-color:#aab3bf;background:linear-gradient(160deg,rgba(192,200,210,.3),var(--sky))}.pod.b{border-color:#c47a3a;background:linear-gradient(160deg,rgba(205,127,50,.25),var(--sky))}
+.dl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.dl li{background:var(--sky);border-radius:16px;padding:12px 16px;animation:pop .5s both}.dl .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.dl .vv{color:var(--blue);font-weight:800}.dl p{margin:4px 0 0;color:var(--mut);font-size:.95rem;word-break:break-word}.dl small{color:var(--mut)}
+.dl button.x{border:0;background:#d33;color:#fff;border-radius:8px;padding:2px 8px;cursor:pointer;margin-left:6px}
+.empty{color:var(--mut);text-align:center;padding:14px}
+/* ===== MODAL ===== */
+.ov{position:fixed;inset:0;z-index:50;background:rgba(8,16,40,.7);display:none;align-items:center;justify-content:center;padding:14px;overflow:auto}.ov.show{display:flex}
+.mod{background:var(--card);color:var(--tx);border-radius:24px;max-width:520px;width:100%;max-height:94vh;overflow:auto;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.5);animation:pop .35s both}
+.mod h3{font-size:1.5rem;color:var(--h)}.mod .btn{width:100%;text-align:center;margin-top:10px}
+.warn{background:rgba(255,193,7,.18);border:2px solid #f2b705;border-radius:14px;padding:10px 14px;font-weight:700;font-size:.93rem}
+.cv{width:100%;border-radius:14px;border:2px solid var(--ln);touch-action:none;cursor:crosshair;background:#fff}
+.steps{display:flex;gap:6px;margin-bottom:12px}.steps i{flex:1;height:6px;border-radius:9px;background:var(--ln)}.steps i.on{background:var(--blue)}
+.mod .row2{display:flex;gap:8px}.mod .row2 .btn{margin-top:10px}
+</style></head><body>
+
+<button class="theme" id="theme" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema"><span id="themeic">🌙</span></button>
+<header class="hero" id="topo">
+<img class="logo" src="https://i.ibb.co/ksnyrcLG/IMG-20261130-WA0091.jpg" alt="Associação de Equoterapia e Acolhimentos Assistenciais de Bauru">
+<div class="wrap">
+<h1>EU JÁ DOEI,<br>AGORA É SUA VEZ! 💙</h1>
+<p><b>Uma pequena atitude pode abrir caminhos para grandes transformações.</b></p>
+<div class="badge"><img src="https://i.ibb.co/SD2Lzcfg/IMG-20261130-WA0092.jpg" alt="#diadedoar"><span>O Dia de Doar é um movimento mundial que celebra a generosidade e incentiva pessoas a apoiarem causas sociais. Hoje, queremos convidar você a fazer parte dessa corrente do bem!</span></div>
+<a class="btn light" href="#ajudar" style="font-size:1.1rem">QUERO FAZER PARTE DESSA CORRENTE!</a>
+</div>
+<div id="hearts"></div>
+<svg class="wave" viewBox="0 0 1200 50" preserveAspectRatio="none"><path d="M0 30 Q300 0 600 28 T1200 20 V50 H0Z" style="fill:var(--bg)"/></svg>
+</header>
+
+<section id="causa"><div class="wrap" style="max-width:760px">
+<div class="rv"><h2>Um pouco sobre nossa causa</h2>
+<p>Desde 2015, a Associação de Equoterapia e Acolhimentos Assistenciais de Bauru trabalha para proporcionar atendimento gratuito a crianças, adolescentes e adultos com deficiência em situação de vulnerabilidade social.</p>
+<p>Por meio da equoterapia, do acolhimento psicológico e de atividades terapêuticas, ajudamos pessoas a desenvolver suas potencialidades, conquistar autonomia e viver novas experiências.</p>
+<p><b>Atualmente, temos mais de 150 pessoas na fila de espera por uma oportunidade de atendimento.</b> Sua contribuição pode nos ajudar a ampliar esse trabalho!</p>
+<span class="stat"><b data-n="2015">0</b>desde</span><span class="stat"><b data-n="150">0</b>pessoas na fila de espera</span></div>
+
+</div></section>
+
+<section class="sky" id="ajudar"><div class="wrap">
+<h2>Escolha como você quer ajudar! 🐴</h2>
+<p>Existem muitas maneiras de fazer a diferença. Escolha como você pode contribuir e faça parte dessa transformação! 💙</p>
+<div class="grid">
+
+<div class="card wide rv" id="pix"><span class="tag">Mais rápido</span>
+<div class="ic">💸</div><h3>1 · Faça uma doação via Pix</h3>
+<div class="pix"><div><div id="qr" aria-label="QR Code Pix"></div></div>
+<div><p style="margin-top:0">Escolha um valor e o QR Code se atualiza. Abra o app do seu banco, leia o código e pronto!</p>
+<div class="amts" id="amts"><button data-v="10">R$ 10</button><button data-v="25">R$ 25</button><button data-v="50">R$ 50</button><button data-v="100">R$ 100</button><button data-v="255">R$ 255</button><button data-v="0" id="other">Outro valor</button><input class="o" id="oval" type="number" min="1" step="1" placeholder="R$"></div>
+<p>Chave Pix (CNPJ):<br><span class="key" id="key"></span></p>
+<div class="amts"><button class="btn" id="cpy">COPIAR CHAVE PIX</button><button class="btn ghost" id="cpc">Copiar Pix Copia e Cola</button><button class="btn ghost" id="done">JÁ FIZ MINHA DOAÇÃO!</button></div>
+<p style="font-size:.92rem;color:var(--mut)"><i>“Não importa o tamanho da sua contribuição. O que importa é fazer parte dessa transformação!”</i><br>Confira sempre o nome do recebedor no app do banco antes de confirmar.</p>
+<div class="reg" id="registrar">
+<h3>🧾 Registre sua doação e entre para o Mural do Bem!</h3>
+<p style="margin-top:0">Fez o Pix? Registre aqui para aparecer na lista e inspirar novos doadores. Para evitar contagens falsas, pedimos o <b>comprovante</b> (enviado ao WhatsApp da Associação).</p>
+<p>Valor: <span class="sel" id="selv">escolha acima ☝️</span></p>
+<label class="fld">Seu nome<input type="text" id="rn" maxlength="30" autocomplete="name" placeholder="Como quer aparecer"></label>
+<label class="fld">Comentário (opcional)<textarea id="rc" maxlength="140" placeholder="Deixe uma mensagem de carinho 💙"></textarea></label>
+<label class="chk"><input type="checkbox" id="ra"><span>🕶️ Quero doar de forma <b>anônima</b> (meu nome será ocultado no site e os dados do comprovante serão borrados)</span></label>
+<input class="hp" id="rh" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" id="regbtn" type="button">REGISTRAR DOAÇÃO 💙</button>
+</div></div></div>
+
+<div class="card wide rv" id="mural"><div class="ic">🏆</div><h3>Mural do Bem · quem já doou</h3><div class="totals"><span class="stat"><b id="tdon">0</b>doadores</span><span class="stat"><b id="ttot">R$ 0</b>arrecadados pelo site</span></div><h3 style="font-size:1.2rem">Ranking das maiores doações</h3><div class="podium" id="podium"></div><h3 style="font-size:1.2rem">💬 Mensagens dos doadores</h3><ul class="dl" id="dlist"><li class="empty">Carregando…</li></ul><div style="text-align:center"><button class="btn ghost" id="more" style="display:none;margin-top:14px">Ver mais</button></div></div>
+
+<div class="card rv"><div class="ic">🌟</div><h3>2 · Seja um apoiador mensal!</h3>
+<p>Projeto de apadrinhamento <b>PASSO, TROTE E GALOPE DO BEM</b>: contribua todo mês, de acordo com as suas possibilidades, para manter os atendimentos gratuitos.</p>
+<div class="tiers"><div class="tier">🐴 <b>PASSO DE AMOR</b><br>R$ 50 a R$ 250 por mês</div><div class="tier">🐎 <b>TROTE DE SOLIDARIEDADE</b><br>R$ 350 a R$ 450 por mês</div><div class="tier">🏇 <b>GALOPE DO BEM</b><br>a partir de R$ 500 por mês</div></div>
+<a class="btn wl" data-m="Olá! Conheci a campanha do Dia de Doar e quero ser apoiador mensal no projeto Passo, Trote e Galope do Bem. Pode me orientar?">QUERO SER UM APOIADOR!</a></div>
+
+<div class="card rv"><div class="ic">👗</div><h3>3 · Doe roupas e ajude nosso bazar!</h3>
+<p>Nem toda doação precisa ser em dinheiro! Doe roupas, calçados, bolsas, acessórios e outros itens em bom estado. A arrecadação do bazar solidário ajuda a manter os projetos e os atendimentos gratuitos.</p>
+<a class="btn wl" data-m="Olá! Conheci a campanha do Dia de Doar e gostaria de doar itens para o bazar solidário. Como combinamos a entrega?">QUERO DOAR PARA O BAZAR!</a></div>
+
+<div class="card rv"><div class="ic">🎨</div><h3>4 · Doe seu serviço ou talento!</h3>
+<p><b>Você também pode doar aquilo que sabe fazer!</b></p>
+<div class="chips"><span>📸 Fotografia e filmagem</span><span>🎨 Design e artes</span><span>📣 Marketing digital</span><span>🔧 Manutenção e reparos</span><span>💻 Informática</span><span>📊 Administrativo</span><span>⚖️ Jurídico</span><span>🚚 Transporte e logística</span><span>🍽️ Alimentação para eventos</span><span>🎉 Organização de eventos</span><span>✨ Outros serviços</span></div>
+<p>Estamos abertos a propostas e a conhecer talentos que queiram colaborar.</p>
+<a class="btn wl" data-m="Olá! Conheci a campanha do Dia de Doar e gostaria de doar meu serviço/talento para a Associação. Posso contar o que faço?">QUERO DOAR MEU TALENTO!</a></div>
+
+<div class="card rv"><div class="ic">📦</div><h3>5 · Doe materiais e equipamentos!</h3>
+<p>Empresas e pessoas podem contribuir com materiais e produtos que ajudam no funcionamento da Associação:</p>
+<div class="chips"><span>📎 Material de escritório</span><span>🧼 Limpeza e higiene</span><span>🥪 Alimentos para eventos</span><span>🖥️ Equipamentos de informática</span><span>🍳 Eletrodomésticos e utensílios</span><span>🧩 Materiais para oficinas e terapias</span></div>
+<a class="btn wl" data-m="Olá! Conheci a campanha do Dia de Doar e gostaria de fazer uma doação de materiais/equipamentos. Pode me orientar?">QUERO FAZER UMA DOAÇÃO!</a></div>
+
+<div class="card rv"><span class="tag">Para empresas</span><div class="ic">🤝</div><h3>6 · Seja um parceiro da nossa causa!</h3>
+<p><b>Sua empresa também pode fazer parte dessa transformação!</b> É possível contribuir financeiramente, doar produtos, oferecer serviços, apoiar projetos específicos ou firmar parcerias institucionais.</p>
+<a class="btn wl" data-m="Olá! Conheci a campanha do Dia de Doar e represento uma empresa interessada em apoiar a Associação. Podemos conversar?">QUERO APOIAR COMO EMPRESA!</a></div>
+</div></div></section>
+
+<section class="heartsec"><div class="wrap">
+<blockquote>“Por trás de cada atendimento existe uma pessoa, uma família e uma história que merece uma oportunidade.”</blockquote>
+<p style="max-width:700px;margin:0 auto 18px">Para muitas famílias, a equoterapia seria inacessível sem o apoio de nossa Associação. Nosso trabalho existe para que a condição financeira não seja um impedimento para viver novas possibilidades.</p>
+<h2>Quando cada um faz um pouco, juntos podemos transformar muitas vidas. A sua atitude faz a diferença! 💙</h2>
+<div class="gal"><img src="https://i.ibb.co/cf2LmbY/IMG-20261130-WA0093-1.jpg" alt="Praticantes do Centro de Equoterapia Bauru segurando a bandeira" loading="lazy"><img src="https://i.ibb.co/bjwffMj3/IMG-20261130-WA0094.jpg" alt="Criança sorrindo sobre o cavalo" loading="lazy"><img src="https://i.ibb.co/NnJzjMxG/IMG-20261130-WA0095.jpg" alt="Pessoas idosas em atendimento de equoterapia" loading="lazy"></div>
+</div></section>
+
+<section class="share" id="corrente"><div class="wrap">
+<h2>Corrente do bem: desafie alguém! 🔗</h2>
+<p style="font-size:1.3rem"><b>EU JÁ DOEI, AGORA É SUA VEZ!</b></p>
+<p>Depois de contribuir, que tal convidar mais alguém para fazer parte dessa corrente? Compartilhe e marque amigos e influenciadores!</p>
+<div class="row"><a class="btn" id="shwa" target="_blank" rel="noopener">💬 Compartilhar no WhatsApp</a><button class="btn ghost" id="shig">📸 Instagram (copiar link)</button><button class="btn ghost" id="shcp">🔗 Copiar link</button></div>
+<p class="counter">Sugestão de legenda: “Eu já doei, agora é sua vez! 💙 @centrodeequoterapiabauru #diadedoar”</p>
+</div></section>
+
+<footer><b>Associação de Equoterapia e Acolhimentos Assistenciais de Bauru</b><br>CNPJ: 23.876.283/0001-35<br>
+<a href="https://www.centrodeequoterapiabauru.com.br" target="_blank" rel="noopener">www.centrodeequoterapiabauru.com.br</a> · Instagram <a href="https://www.instagram.com/centrodeequoterapiabauru?xtok=c2J1bzdzenI5aGI2&amp;utm_source=qr" target="_blank" rel="noopener">@centrodeequoterapiabauru</a> · WhatsApp (14) 98822-1900<br>
+<small>Bauru, SP · Campanha Dia de Doar · 1º de dezembro de 2026 💙</small></footer>
+
+<a class="wa wl" data-m="Olá! Conheci a campanha do Dia de Doar e gostaria de saber como posso ajudar a Associação.">💬 Fale conosco</a>
+
+<div class="ov" id="ov"><div class="mod" role="dialog" aria-modal="true">
+<div class="steps"><i id="s1" class="on"></i><i id="s2"></i><i id="s3"></i></div>
+
+<div id="p1">
+<h3>Confirme sua doação</h3>
+<p>Você está registrando <b id="mv"></b> como <b id="mn"></b>.</p>
+<div class="warn">⚠️ Só registre se o Pix já foi <b>realmente pago</b>. Doações falsas são removidas do mural.</div>
+<label class="chk"><input type="checkbox" id="mchk"><span>Declaro que realizei o Pix no valor informado.</span></label>
+<label class="fld">📎 Anexe o comprovante (print ou foto)<input type="file" id="mfile" accept="image/*" style="margin-top:6px;width:100%"></label>
+<button class="btn" id="m1" type="button" disabled>Continuar</button>
+<button class="btn ghost" data-close type="button">Cancelar</button>
+</div>
+
+<div id="p2" style="display:none">
+<h3>Enviar comprovante</h3>
+<p id="blurtip" style="margin-top:0"></p>
+<canvas class="cv" id="cv"></canvas>
+<div class="row2"><button class="btn ghost" id="mreset" type="button" style="display:none">↺ Desfazer</button></div>
+<label class="chk" id="blurchk" style="display:none"><input type="checkbox" id="mblur"><span>Conferi: meu nome, CPF e dados pessoais estão borrados.</span></label>
+<button class="btn" id="msend" type="button" disabled>📲 Enviar comprovante pelo WhatsApp</button>
+<p style="font-size:.85rem;color:var(--mut);margin:8px 0 0">Ao abrir o WhatsApp, escolha o contato da Associação e envie a imagem. Depois volte aqui.</p>
+<button class="btn" id="mfin" type="button" disabled>✅ Já enviei · Concluir registro</button>
+<button class="btn ghost" data-close type="button">Cancelar</button>
+</div>
+
+<div id="p3" style="display:none;text-align:center">
+<div style="font-size:3rem">💙🎉</div>
+<h3>Doação registrada! Muito obrigado!</h3>
+<p>Agora ajude a corrente do bem: <b>desafie amigos</b> a doar também!</p>
+<button class="btn" id="msh" type="button">💬 Compartilhar com amigos</button>
+<button class="btn ghost" id="mcp" type="button">🔗 Copiar link</button>
+<button class="btn ghost" data-close type="button">Fechar</button>
+</div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* ===== CONFIGURAÇÃO (edite aqui) ===== */
+var C={cnpj:"23876283000135",cnpjFmt:"23.876.283/0001-35",nome:"ASSOC EQUOTERAPIA BAURU",cidade:"BAURU",whats:"5514988221900"};
+/* ===================================== */
+function $(i){return document.getElementById(i)}
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("show");setTimeout(function(){e.classList.remove("show")},2600)}
+function f(id,v){return id+("0"+v.length).slice(-2)+v}
+function crc(s){var c=0xFFFF;for(var i=0;i<s.length;i++){c^=s.charCodeAt(i)<<8;for(var j=0;j<8;j++)c=(c&0x8000)?((c<<1)^0x1021)&0xFFFF:(c<<1)&0xFFFF}return("000"+c.toString(16).toUpperCase()).slice(-4)}
+function pix(a){var p=f("00","01")+f("01","11")+f("26",f("00","br.gov.bcb.pix")+f("01",C.cnpj))+f("52","0000")+f("53","986");if(a>0)p+=f("54",a.toFixed(2));p+=f("58","BR")+f("59",C.nome)+f("60",C.cidade)+f("62",f("05","DIADEDOAR"))+"6304";return p+crc(p)}
+var amt=0,code="";function brl(v){return "R$ "+Number(v).toLocaleString("pt-BR",{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2})}
+function draw(){code=pix(amt);if($("selv"))$("selv").textContent=amt>0?brl(amt):"escolha acima ☝️";var q=$("qr");q.innerHTML="";try{new QRCode(q,{text:code,width:200,height:200,correctLevel:QRCode.CorrectLevel.M})}catch(e){q.textContent="QR indisponível: use a chave Pix."}}
+$("key").textContent=C.cnpjFmt;draw();
+var btns=$("amts").querySelectorAll("button");
+btns.forEach(function(b){b.onclick=function(){btns.forEach(function(x){x.classList.remove("on")});b.classList.add("on");var o=b.id==="other";$("oval").style.display=o?"inline-block":"none";if(o){$("oval").focus();amt=parseFloat($("oval").value)||0}else amt=+b.dataset.v;draw()}});
+$("oval").oninput=function(){amt=parseFloat(this.value)||0;draw()};
+function copy(t,m){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast(m)},function(){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast(m)}catch(e){toast("Não consegui copiar. Selecione e copie manualmente.")}a.remove()})}
+$("cpy").onclick=function(){copy(C.cnpjFmt,"Chave Pix copiada! 💙")};
+$("cpc").onclick=function(){copy(code,"Pix Copia e Cola copiado!")};
+$("done").onclick=function(){toast("Muito obrigado! 💙 Registre sua doação no Mural!");burst();setTimeout(function(){$("registrar").scrollIntoView({behavior:"smooth",block:"center"})},900)};
+document.querySelectorAll(".wl").forEach(function(a){a.href="https://wa.me/"+C.whats+"?text="+encodeURIComponent(a.dataset.m);a.target="_blank";a.rel="noopener"});
+var url=location.href.split("#")[0],msg="Eu já doei, agora é sua vez! 💙 Participe do Dia de Doar e ajude a Equoterapia de Bauru: "+url;
+$("shwa").href="https://wa.me/?text="+encodeURIComponent(msg);
+$("shcp").onclick=function(){copy(url,"Link copiado! Compartilhe 💙")};
+$("shig").onclick=function(){copy(url,"Link copiado! Cole nos stories ou na bio do Instagram 💙")};
+function heart(x,s,d,dl){var h=document.createElement("span");h.className="heart";h.textContent="💙";h.style.cssText="left:"+x+"%;font-size:"+s+"px;animation-duration:"+d+"s;animation-delay:"+dl+"s";return h}
+var hs=$("hearts"),shoe='<svg width="18" height="18" viewBox="0 0 28 28" aria-hidden="true"><path d="M5 24V12a9 9 0 0 1 18 0v12h-5V12a4 4 0 0 0-8 0v12z" fill="#fff"/></svg>';
+[[10,2.1,16,0],[36,1.7,21,-7],[60,1.4,26,-13]].forEach(function(c){var r=document.createElement("div");r.className="runner";r.style.cssText="bottom:"+c[0]+"px;animation-duration:"+c[2]+"s;animation-delay:"+c[3]+"s";var h="";for(var i=0;i<6;i++)h+='<span class="m" style="opacity:'+((i+1)/8).toFixed(2)+';font-size:'+(c[1]*0.55)+'rem">'+(i%2?"💙":shoe)+'</span>';r.innerHTML=h+'<span class="hf" style="font-size:'+c[1]+'rem"><span class="hb">🐎</span></span>';hs.appendChild(r)});
+function burst(){for(var i=0;i<18;i++){var h=heart(10+Math.random()*80,20+Math.random()*20,3+Math.random()*2,Math.random());h.style.position="fixed";h.style.zIndex=40;document.body.appendChild(h);setTimeout(function(e){e.remove()},6500,h)}}
+
+/* ===== TEMA ===== */
+(function(){var r=document.documentElement,b=$("theme"),ic=$("themeic");
+function cur(){var t=r.getAttribute("data-theme");return t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}
+function paint(){var d=cur()==="dark";ic.textContent=d?"☀️":"🌙";var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?"#0d1a38":"#12285a"}
+b.onclick=function(){var n=cur()==="dark"?"light":"dark";r.classList.add("theming");r.setAttribute("data-theme",n);try{localStorage.setItem("tema",n)}catch(e){}paint();setTimeout(function(){r.classList.remove("theming")},700)};
+paint()})();
+
+/* ===== CONTADOR / MURAL ===== */
+var API="/api/donations",list=[],shown=10,adminKey=null;
+try{if(/[?&]admin/.test(location.search)){adminKey=sessionStorage.getItem("ak")||prompt("Chave de administrador:");if(adminKey)sessionStorage.setItem("ak",adminKey)}}catch(e){}
+function fdate(t){var d=new Date(t);return d.toLocaleDateString("pt-BR")+" "+d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}
+function render(){
+ var tot=0;list.forEach(function(d){tot+=d.v});
+ $("tdon").textContent=list.length;$("ttot").textContent=brl(tot);
+ var top=list.slice().sort(function(a,b){return b.v-a.v}).slice(0,3),pd=$("podium");pd.innerHTML="";
+ var med=[["🥇","Ouro","g"],["🥈","Prata","s"],["🥉","Bronze","b"]];
+ top.forEach(function(d,i){var e=document.createElement("div");e.className="pod "+med[i][2];
+  e.innerHTML='<div class="m">'+med[i][0]+'</div><small>'+med[i][1]+'</small><b></b><div class="v"></div>';
+  e.querySelector("b").textContent=d.a?"Anônimo 💙":d.n;e.querySelector(".v").textContent=brl(d.v);pd.appendChild(e)});
+ if(!top.length)pd.innerHTML='<div class="empty" style="grid-column:1/-1">Seja o primeiro do ranking! 🥇</div>';
+ var ul=$("dlist");ul.innerHTML="";
+ if(!list.length)ul.innerHTML='<li class="empty">Ainda não há doações registradas. Seja o primeiro! 💙</li>';
+ list.slice(0,shown).forEach(function(d){var li=document.createElement("li");
+  li.innerHTML='<div class="top"><b class="nm"></b><span class="vv"></span></div><p class="cm"></p><small></small>';
+  li.querySelector(".nm").textContent=(d.a?"🕶️ Anônimo":"💙 "+d.n);li.querySelector(".vv").textContent=brl(d.v);
+  var p=li.querySelector(".cm");if(d.c)p.textContent="“"+d.c+"”";else p.remove();
+  li.querySelector("small").textContent=fdate(d.t);
+  if(adminKey){var x=document.createElement("button");x.className="x";x.textContent="apagar";x.onclick=function(){if(!confirm("Apagar esta doação?"))return;fetch(API,{method:"DELETE",headers:{"content-type":"application/json","x-admin-key":adminKey},body:JSON.stringify({id:d.id})}).then(function(r){if(!r.ok)throw 0;load()}).catch(function(){toast("Chave inválida ou erro.")})};li.querySelector(".vv").appendChild(x)}
+  ul.appendChild(li)});
+ $("more").style.display=list.length>shown?"inline-block":"none"}
+$("more").onclick=function(){shown+=10;render()};
+function load(){fetch(API,{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){list=j.items||[];render()}).catch(function(){$("dlist").innerHTML='<li class="empty">Mural indisponível no momento.</li>'})}
+load();setInterval(load,60000);
+
+/* ===== FLUXO DE REGISTRO ===== */
+var cv=$("cv"),cx=cv.getContext("2d"),orig=null,pixl=null,strokes=0,sent=false,blobF=null,dv=0,dn="",dc="",da=false;
+function step(n){["p1","p2","p3"].forEach(function(p,i){$(p).style.display=i===n-1?"block":"none"});["s1","s2","s3"].forEach(function(p,i){$(p).classList.toggle("on",i<n)})}
+function closeM(){$("ov").classList.remove("show");document.body.style.overflow=""}
+document.querySelectorAll("[data-close]").forEach(function(b){b.onclick=closeM});
+$("regbtn").onclick=function(){
+ if(!(amt>=1)){toast("Escolha ou digite o valor da doação acima ☝️");$("pix").scrollIntoView({behavior:"smooth"});return}
+ if($("rh").value)return;
+ da=$("ra").checked;dn=$("rn").value.trim();dc=$("rc").value.trim();
+ if(!da&&!dn){toast("Digite seu nome ou marque a opção anônimo.");$("rn").focus();return}
+ dv=amt;$("mv").textContent=brl(dv);$("mn").textContent=da?"doador anônimo":dn;
+ $("mchk").checked=false;$("mfile").value="";$("m1").disabled=true;sent=false;strokes=0;blobF=null;
+ $("msend").disabled=true;$("mfin").disabled=true;$("mblur").checked=false;
+ step(1);$("ov").classList.add("show");document.body.style.overflow="hidden"};
+function chk1(){$("m1").disabled=!($("mchk").checked&&$("mfile").files.length)}
+$("mchk").onchange=chk1;$("mfile").onchange=chk1;
+function pixelate(img,w,h){var o=document.createElement("canvas");o.width=w;o.height=h;var t=document.createElement("canvas"),k=Math.max(8,Math.round(w/70));t.width=Math.ceil(w/k);t.height=Math.ceil(h/k);var tc=t.getContext("2d");tc.drawImage(img,0,0,t.width,t.height);var oc=o.getContext("2d");oc.imageSmoothingEnabled=false;oc.drawImage(t,0,0,t.width,t.height,0,0,w,h);return o}
+$("m1").onclick=function(){
+ var fl=$("mfile").files[0];if(!fl)return;
+ if(!/^image\//.test(fl.type)){toast("Envie uma imagem (print ou foto).");return}
+ var fr=new FileReader();fr.onload=function(){var im=new Image();im.onload=function(){
+  var sc=Math.min(1,1100/im.width),w=Math.round(im.width*sc),h=Math.round(im.height*sc);cv.width=w;cv.height=h;cx.drawImage(im,0,0,w,h);
+  orig=cx.getImageData(0,0,w,h);pixl=pixelate(cv,w,h);
+  $("blurtip").innerHTML=da?"🕶️ <b>Modo anônimo:</b> passe o dedo (ou mouse) sobre seu <b>nome, CPF, banco e dados pessoais</b> para borrar. Deixe o valor visível.":"Confira se o comprovante está legível. Ele será enviado à Associação.";
+  $("mreset").style.display=da?"block":"none";$("blurchk").style.display=da?"flex":"none";
+  $("msend").disabled=da;step(2)};im.src=fr.result};fr.readAsDataURL(fl)};
+var drawing=false;
+function pos(e){var r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*cv.width/r.width,y:(e.clientY-r.top)*cv.height/r.height}}
+function brush(e){var p=pos(e),R=Math.max(18,cv.width/22);cx.save();cx.beginPath();cx.arc(p.x,p.y,R,0,7);cx.clip();cx.drawImage(pixl,0,0);cx.restore()}
+cv.onpointerdown=function(e){if(!da)return;drawing=true;cv.setPointerCapture(e.pointerId);brush(e);strokes++;chkBlur()};
+cv.onpointermove=function(e){if(drawing)brush(e)};
+cv.onpointerup=cv.onpointercancel=function(){drawing=false};
+$("mreset").onclick=function(){cx.putImageData(orig,0,0);strokes=0;$("mblur").checked=false;chkBlur()};
+function chkBlur(){$("msend").disabled=da&&!($("mblur").checked&&strokes>0)}
+$("mblur").onchange=function(){if(this.checked&&!strokes){this.checked=false;toast("Borre seus dados antes de confirmar.")}chkBlur()};
+function wmsg(){return "Olá! Fiz uma doação de "+brl(dv)+" via Pix na campanha Dia de Doar ("+(da?"doador anônimo":dn)+"). Segue o comprovante. 💙"}
+$("msend").onclick=function(){
+ cv.toBlob(function(b){blobF=new File([b],"comprovante-dia-de-doar.jpg",{type:"image/jpeg"});
+  var fin=function(){sent=true;$("mfin").disabled=false;toast("Depois de enviar no WhatsApp, toque em Concluir ✅")};
+  if(navigator.canShare&&navigator.canShare({files:[blobF]})){navigator.share({files:[blobF],text:wmsg()}).then(fin).catch(function(e){if(e&&e.name!=="AbortError")fallback(fin)})}else fallback(fin)},"image/jpeg",.88)};
+function fallback(fin){var a=document.createElement("a");a.href=URL.createObjectURL(blobF);a.download=blobF.name;document.body.appendChild(a);a.click();a.remove();toast("Imagem salva! Anexe-a na conversa do WhatsApp 📎");setTimeout(function(){window.open("https://wa.me/"+C.whats+"?text="+encodeURIComponent(wmsg()),"_blank")},600);fin()}
+$("mfin").onclick=function(){
+ if(!sent)return;var b=this;b.disabled=true;b.textContent="Registrando…";
+ fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({n:dn,v:dv,c:dc,a:da,h:""})})
+ .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"erro");return j})})
+ .then(function(){step(3);burst();load();$("rn").value="";$("rc").value="";$("ra").checked=false;b.textContent="✅ Já enviei · Concluir registro"})
+ .catch(function(e){toast(e.message||"Falha ao registrar. Tente de novo.");b.disabled=false;b.textContent="✅ Já enviei · Concluir registro"})};
+function shareNow(){if(navigator.share){navigator.share({title:"Dia de Doar",text:msg,url:url}).catch(function(){})}else window.open("https://wa.me/?text="+encodeURIComponent(msg),"_blank")}
+$("msh").onclick=shareNow;$("mcp").onclick=function(){copy(url,"Link copiado! Compartilhe 💙")};
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-n]").forEach(function(n){var t=+n.dataset.n,s=0,st=Math.max(1,Math.round(t/40)),iv=setInterval(function(){s=Math.min(t,s+st);n.textContent=s+(t==150?"+":"");if(s>=t)clearInterval(iv)},30)});io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+</script></body></html>
